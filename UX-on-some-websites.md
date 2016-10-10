@@ -23,12 +23,12 @@ ___
 
 * _[github.com](https://github.com/)_ 
 
-Why: 
+**Why:** Difficult to navigate through the website. Hard to understand how to use some things when using it at first. Pretty advanced for a first time user and it takes a while to learn how to use the websites all functions.
 
 * _[webhallen.com](https://webhallen.com)_ 
 
-Why: 
+**Why:** Bad design, huge ad to the right and not responsive. The website is very cluttered with a lot of information at the same time and the text is hard to read on a big monitor.
 
 * _[stackoverflow.com](https://stacjoverflow.com)_
 
-Why: 
+**Why:** Hard to navigate around and takes a lot of time to learn. Stale design which makes the site look boring.

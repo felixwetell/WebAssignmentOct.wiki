@@ -1,4 +1,4 @@
-# Good/bad websites (with motivation why):
+## Good/bad websites (with motivation why):
 
 This is a short analyse of some websites with good or bad UX (User Experience). This is only my opinion and should be taken with consideration before you say anything. 
 ___

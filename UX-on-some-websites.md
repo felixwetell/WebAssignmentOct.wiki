@@ -7,15 +7,15 @@ ___
 
 * _[sweclockers.com](https://sweclockers.com)_
 
-**Why:** 
+**Why:** Clearly marked tabs that lead user to different pages of the website. Soft colours that does not strain the eys too much and overall slick design. Ads are also a positive thing, because they are focused on the websites content(computer ads on a computer website). 
 
 * _[flatuicolors.com](https://flatuicolors.com)_
 
-Why:
+**Why:** Simple website that is used to copy colours. Simple design and good content. Not to many ad links.
 
 * _[ratsit.se](https://ratsit.se)_
 
-Why:
+**Why:** Easy to use, even when entering the first time. Not too cluttered with ads and good design. 
 
 ___
 
